@@ -1,0 +1,256 @@
+body {
+    margin: 0;
+     background-color: #f8fafc
+}
+.icon-design,.div-icon1,.div-icon2,.div-icon3,.char-sty {
+    height: 50px;
+    width: 55px;
+    background-color: rgb(79, 57, 246);
+}
+.color1 {
+    color: rgb(127, 34, 254);
+}
+.color2 {
+    color: rgb(106, 114, 130);
+}
+.bg1 {
+    background-color: rgb(79, 57, 246);
+}
+.bord1 {
+    border: 1px solid rgb(79, 57, 246);
+}
+.shdow-hover {
+    transition:box-shadow .3s ;
+}
+.shdow-hover:hover {
+    box-shadow: 0px 3px 8px 1px rgba(79, 57, 246, 0.407);
+}
+.w-5 {
+    width: 5%;
+}
+.img-style {
+    width:40px; 
+    height:40px; 
+    object-fit:cover;
+}
+.iconhov {
+    cursor: pointer;
+   
+}
+.w-30p {
+    width: 35px;
+}
+.iconhov:hover {
+    background-color: #d9d9d989;
+    border-radius: 8px;
+    width: 35px;
+    height: 40px;   
+}
+.iconhov:hover  .i-h {
+    color: rgba(0, 0, 0, 0.803);
+}
+
+#myForm{
+    display: none; 
+
+    width: 500px;
+    padding: 20px;
+    border: 1px solid #ccc;
+    padding-top: 0 !important;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    scrollbar-width: none;             
+    -ms-overflow-style: none;
+    z-index: 1000;
+    background-color: #fff;
+    
+}
+#myForm .sticky-top {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+#myForm::-webkit-scrollbar {
+  display: none;                     
+}
+.form-control {
+    background-color: rgb(249, 250, 251);
+    border: 2px solid rgb(229, 231, 235);
+    border-radius: 10px;
+    padding-block: 10px;
+}
+.form-control:focus {
+    border-color: rgb(142, 81, 255);
+     background-color: white;
+    box-shadow: 0 0 0 0 white;
+}
+
+
+.bt {
+    border: none;
+    background-color: white;
+    border-radius:10px ;
+    
+    color:oklch(70.7% .022 261.325) ;
+}
+.c-h1 {
+    transition: color .5;
+}
+.c-h1:hover {
+    color: black;
+}
+.text-gold {
+    color: gold;
+    font-size: 13px;
+}
+.form-check-input:focus {
+    border: none;
+    box-shadow: none;
+}
+.bt2 ,.bt3{
+    text-align: center;
+    border-radius: 10px;
+    width: 200px;
+    height: 40px;
+    padding: 5px 10px;
+    border: none;
+    font-weight: bold;
+    display: inline-block;
+    transition:background-color .3s ;
+    margin-right: 10px;
+}
+
+.bt2:hover{
+    background-color: #ebe6e7;
+}
+
+.bt3 {
+    background-color: rgb(79, 57, 246);
+    color: white;
+    transition:box-shadow .3s ;
+    
+}
+.bt3:hover {
+     box-shadow: 0px 3px 8px 1px rgba(79, 57, 246, 0.407);
+}
+
+.border11 {
+    border-bottom:  1px solid rgb(243, 244, 246);
+}
+
+
+.bg-5 {
+    background-color: #f8fafc;
+}
+
+.div-icon1{
+ background-color:#155dfc
+
+}
+.div-icon2 {
+    background-color: rgb(255, 185, 0);
+}
+.div-icon3 {
+    background-color: #ff2056;
+}
+.style-div2 {
+    height: 25px;
+    width: 25px;
+    background-color: rgb(219, 234, 254);
+}
+.color4 {
+    color: rgb(21, 93, 251);
+}
+.color5 {
+    color: #7f22fe;
+}
+.color6 {
+    color: #009966;
+}
+.fs-7 {
+    font-size: 10px;
+}
+.style-div3,.style-div4,.style-div6 {
+    height: 35px;
+    width: 35px;
+    background-color: #ede9fe;
+}
+.style-div4 {
+    background-color: #d0fae5;
+}
+.bg-w {
+    background-color: white;
+}
+
+.bg-9 {
+    background-color: rgb(254, 243, 198);
+}
+.bg-90 {
+    background-color: rgb(255, 185, 0);
+}
+.bg-6 {
+    border-top:1px solid rgb(243, 244, 246);
+
+
+}
+.color-8 {
+    color: oklch(55.5% .163 48.998);
+}
+.color-12 {
+    color: rgb(236, 0, 63);
+}
+
+.w-f {
+    width: fit-content;
+}
+
+.style-div7 {
+      background-color: #d0fae576;
+}
+.style-div7:hover {
+      background-color: #d0fae5;
+}
+
+.bg-10 {
+    background-color: #fff7ed;
+}
+.bg-11 {
+    background-color: #fbf9fa;
+}
+
+.style-div22 {
+    background-color: oklch(95% .052 163.051);
+    width: 45px;
+    height: 45px;
+}
+.bg-12 {
+    background-color: rgb(255, 228, 230);
+}
+
+.bg-13{
+    background-color: #fef2f2;
+}
+.bg-14{
+    background-color: #fff1f2;
+}
+
+
+@media screen and (min-width: 0px) and (max-width: 596px) {
+    .d-non {
+        display: none !important;
+    }
+    #myForm{
+        width: 90%;
+        margin: auto;
+    }
+    .bt2 {
+        width: 90%;
+        margin:0 auto 10px;
+    }
+    .bt3 {
+        width: 90%;
+        margin: 0 auto;
+    }
+}

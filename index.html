@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Document</title>
+</head>
+<body >
+
+   <nav class="bg-white sticky-top" >
+          <div class="container-lg px-md-3 px-sm-3 d-flex justify-content-between pt-2">
+            <div class="d-flex gap-2 ">
+                <div class="icon-design rounded-4 d-flex justify-content-center align-items-center align-self-center">
+                       <i class="fa-solid fa-user text-white"></i>
+                </div>
+                <div class=" align-self-center">
+                    <h3 class="m-0 p-0">Contact <span class="color1">Hub</span></h3>
+                    <p class="m-0 p-0 color2 d-non">Smart Contact Manager</p>
+                </div>
+            </div>
+            <div >
+                <ul class="list-unstyled  d-flex gap-4 pt-2 ">
+                      <li><button id="showBtn" type="button" class=" bg1 rounded-3 py-2 px-3 text-white fw-bolder bord1 shdow-hover">
+                                <i class="fa-solid fa-plus me-1"></i>
+                                Add <span class="d-non">Contact</span>
+                      </button>
+                     </li>
+                      <li class="align-self-center iconhov d-non w-30p  d-flex justify-content-center align-items-center">
+                        <i class="fa-solid fa-bell color2 fs-6  i-h"></i>
+                      </li>
+                      <li class="align-self-center iconhov w-30p d-non d-flex justify-content-center align-items-center">
+                        <i class="fa-solid fa-gear color2 fs-6 i-h"></i>
+                      </li>
+                      <li class="align-self-center">
+                         <img 
+                        src="imgs/avatar-1.jpg" 
+                        class="rounded-3 flex-shrink-0 img-style"
+                        alt="img-person">     
+                      </li>
+                      
+                </ul>
+            </div>
+          </div>
+       
+   </nav>
+
+ <form id="myForm" class="h-75 my-auto rounded-3 overflow-auto">
+             <div class="d-flex justify-content-between mb-3 border11 pb-3  sticky-top bg-white pt-3 ">
+                      <h3>Add New Contact</h3>
+                      <button id="hideBtn" type="button" class="bt  d-block"> <i class="fa-solid fa-xmark"></i></button>
+             </div>
+
+             <div class="mb-3">
+                <label for="fullNameInput" class="form-label r ">Full Name <span class="text-danger fw-bolder">*</span> </label>
+                <input type="text" class="form-control" id="fullNameInput" placeholder="Enter full name">
+                  <span id="fullNameInput-error" style="color: rgb(255, 32, 86); font-size:0.85rem; display:none;"></span>
+
+              </div>
+             <div class="mb-3">
+                <label for="phoneNumberInput" class="form-label r ">Phone Number  <span class="text-danger fw-bolder">*</span> </label>
+                <input type="text" class="form-control" id="phoneNumberInput" placeholder="e.g., 01088801023">
+                  <span id="phoneNumberInput-error" style="color: oklch(64.5% .246 16.439); font-size:0.85rem; display:none;"></span>
+              </div>
+             <div class="mb-3">
+                <label for="emailInput" class="form-label r ">Email Address  <span class="text-danger fw-bolder">*</span> </label>
+                <input type="email" class="form-control" id="emailInput" placeholder="name@ex.com">
+                <span id="emailInput-error" style="color: oklch(64.5% .246 16.439); font-size:0.85rem; display:none;"></span>
+
+              </div>
+             <div class="mb-3">
+                <label for="ddressInput" class="form-label r "> Address  <span class="text-danger fw-bolder">*</span> </label>
+                <input type="text" class="form-control" id="ddressInput" placeholder="Enter Address">
+                <span id="ddressInput-error" style="color: oklch(64.5% .246 16.439); font-size:0.85rem; display:none;"></span>
+
+              </div>
+             <div class="mb-3">
+                <label for="imgInput" class="form-label r "> Enter Img  <span class="text-danger fw-bolder">*</span> </label>
+                <input type="file" class="form-control" id="imgInput" placeholder="Enter Address">
+                
+              </div>
+             <div class="mb-3">
+                <label for="groupInput" class="form-label r "> Group  <span class="text-danger fw-bolder">*</span> </label>
+                 <select class="form-control" aria-label="Default select example" id="groupInput">
+                <option selected> select a group</option>
+                <option value="Family">Family</option>
+                <option value="Friends">Friends</option>
+                <option value="Work">Work</option>
+                <option value="School">School</option>
+                <option value="Other">Other</option>
+              </select>
+                <span id="groupInput-error" style="color: oklch(64.5% .246 16.439); font-size:0.85rem; display:none;"></span>
+
+              </div>
+             
+              <div class="mb-3">
+                <label for="noteInput"  class="form-label">Notes</label>
+                <input class="form-control " placeholder="Add note  about this contact" id="noteInput" rows="2"></input>
+              </div>
+              <div class="d-flex gap-3 my-4">
+                  <div class="form-check ">
+                    <input class="form-check-input p-2" type="checkbox"  id="box1Input">
+                    <label class="form-check-label c-h1 color2" for="box1Input">
+                      <i class="fa-solid fa-star text-gold me-1"></i>
+                    Favorite
+                    </label>
+                  </div>
+                  <div class="form-check">
+                    <input class="form-check-input p-2" type="checkbox"  id="box2Input" >
+                    <label class="form-check-label c-h1 color2" for="box2Input">
+                      <i class="fa-solid fa-heart-crack text-danger me-1"></i>
+                      Emergency
+                    </label>
+                  </div>
+              </div>  
+                <!-- <button class="btn btn-primary" type="button">Login</button> -->
+                 
+                <button id="hideBtn1" type="button" class="bt2 "> Cancel</button>
+                <button  id="add" type="button" class=" bt3"> Save Contact</button>
+  </form>
+<section id="content-home" class="bg-5" >
+       <div class="container pt-4">
+        <div class="row g-2">
+            <div class="col-lg-4 col-sm-6">
+              <div class="content bg-white rounded-4 p-3 d-flex gap-3 ">
+                <div class="div-icon1 d-flex justify-content-center align-items-center rounded-3">
+                      <i class="fa-solid fa-users text-white"></i>
+                </div>
+                <div >
+                    <h6 class="m-0 color2 text-uppercase">total</h6>
+                    <span class="d-inline-block ms-2 fw-bold fs-5" id="total">4</span>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-sm-6">
+              <div class="content bg-white rounded-4 p-3 d-flex gap-3 ">
+                <div class="div-icon2 d-flex justify-content-center align-items-center rounded-3">
+                      <i class="fa-solid fa-star text-white"></i>
+                </div>
+                <div >
+                    <h6 class="m-0 color2 text-uppercase">Favorites</h6>
+                    <span id="totalF" class="d-inline-block ms-2 fw-bold fs-5" >0</span>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-sm-6">
+              <div class="content bg-white rounded-4 p-3 d-flex gap-3 ">
+                <div class="div-icon3 d-flex justify-content-center align-items-center rounded-3">
+                      <i class="fa-solid fa-heart-crack text-white"></i>
+                </div>
+                <div >
+                    <h6 class="m-0 color2 text-uppercase">Emergency</h6>
+                    <span id="totalE" class="d-inline-block ms-2 fw-bold fs-5" >0</span>
+                </div>
+              </div>
+            </div>
+
+        </div>
+        <div class="row pt-4 gy-3 gx-5">
+          <div class="col-lg-8 col-md-12">
+                     <div class="content-1">
+                                 <h2 class="fw-bolder">All Contacts</h2>
+                                 <p class="color2 m-0">Manage and organize your 4 contacts</p>
+                     </div>
+                     <div class="content-1 mt-3">
+                        <input type="search"  oninput="seacrh()" class="form-control bg-white color2  " id="search" placeholder="  Search by name,phone,or mail">
+                     </div>
+                     <div class="row pt-4 gy-3 " id="show-data">
+                       <!-- <div class="col-md-6">
+                         <div class="content bg-w  rounded-4">
+                               <div class="d-flex gap-3 p-3 ps-4">
+                                 <div class="char-sty text-center d-flex align-items-center fw-bolder fs-4 justify-content-center text-white rounded-3">
+                                     A                                    
+                                 </div>
+                                 <div>
+                                  <span class="d-block fw-bolder">ahmed</span>
+                                  <div class="d-flex gap-2 pt-1">
+                                    <div class="style-div2 d-flex justify-content-center align-items-center rounded-3 p-1">
+                                         <i class="fa-solid fa-phone color4 fs-7"></i>
+                                    </div>
+                                    <span class="d-block color2 align-self-center" >01099905045</span>
+                                  </div>
+                                 </div>
+                               </div>
+                                <div class="d-flex gap-2 ps-4 pt-1 ">
+                                    <div class="style-div3 d-flex justify-content-center align-items-center rounded-3 p-1">
+                                     <i class="fa-solid fa-envelope color5"></i>
+                                    </div>
+                                    <span class="d-block color2 align-self-center" >ytrytry@gmail.com</span>
+                                  </div>
+                                <div class="d-flex gap-2 ps-4 pt-2">
+                                    <div class="style-div4 d-flex justify-content-center align-items-center rounded-3 p-1">
+                                    <i class="fa-solid fa-location-dot color6"></i>
+                                    </div>
+                                    <span class="d-block color2 align-self-center" >nasr</span>
+                                  </div>
+                                  <div class="w-f my-2 rounded-3 ms-4 mt-3 bg-9 px-2 py-1  ">
+                                     <span class="color-8">school</span>
+                                  </div>
+                               <div class="bg-6 mt-3 ps-4 py-3 d-flex justify-content-between">
+                                  <div class="d-flex gap-2">
+                                  <button class="style-div6 d-flex justify-content-center    align-items-center rounded-3 p-1 border-0 style-div7">
+                                         <i class="fa-solid fa-phone color6 fs-7"></i>
+                                  </button>
+                                   <a href="mailto:test@gmail.com" class="text-decoration-none">
+                                    <button class="style-div3 d-flex justify-content-center align-items-center rounded-3 border-0 p-1">
+                                     <i class="fa-solid fa-envelope color5"></i>
+                                    </button>
+                                    </a>
+                                  </div>
+                                  <div class="align-self-center d-flex gap-3 pe-3" >
+                                  <button class=" d-flex justify-content-center     align-items-center rounded-3 p-1 border-0 bg-white">
+                                      <i class="fa-regular fa-star color2"></i>
+                                  </button>
+                                  <button class=" d-flex justify-content-center     align-items-center rounded-3 p-1 border-0 bg-white">
+                                    <i class="fa-regular fa-heart color2"></i>
+                                  </button>
+                                  <button class=" d-flex justify-content-center     align-items-center rounded-3 p-1 border-0 bg-white">
+                                   <i class="fa-solid fa-pen color2"></i>
+                                  </button>
+                                  <button class=" d-flex justify-content-center     align-items-center rounded-3 p-1 border-0 bg-white">
+                                  <i class="fa-solid fa-trash color2"></i>
+                                  </button>
+                                  </div>
+                                </div>
+                              </div>
+                         </div> -->
+                       </div>
+          </div>
+           <div class="col-lg-4 col-md-12">
+              <div class="content p-3 bg-w rounded-3 ">
+                <div class="content bg-10 rounded-4 p-3 d-flex gap-3 ">
+                <div class="div-icon2 d-flex justify-content-center align-items-center rounded-3">
+                      <i class="fa-solid fa-star text-white"></i>
+                </div>
+                <div>
+                    <h6 class="m-0 text-black ">Favorites</h6>
+                    <span class="d-inline-block color2" >
+                      Quick access to starred contacts
+                    </span>
+                </div>
+              </div>
+              <div id="favourite">
+                 <!-- <div class="d-flex gap-3 p-2 ps-3 justify-content-between bg-11 mt-3 rounded-3 ">
+                          <div class="d-flex gap-2" >
+                            <div class="char-sty text-center d-flex align-items-center fw-bolder fs-4 justify-content-center text-white rounded-3">
+                                A                                    
+                            </div>
+                            <div>
+                            <span class="d-block fw-bolder">ahmed</span>
+                            <div class="d-flex gap-2 pt-1">
+                              <span class="d-block color2 align-self-center" >01099905045</span>
+
+                            </div>
+                            </div>
+                            </div>
+                              <div class="style-div22 bg12 d-flex justify-content-center align-items-center rounded-3 p-1 align-self-center">
+                                    <i class="fa-solid fa-phone color6 fs-6"></i>
+                              </div>
+                    </div> -->
+                </div>
+            </div>  
+              <div class="content p-3 bg-w rounded-3  mt-3">
+                <div class="content bg-13 rounded-4 p-3 d-flex gap-3 ">
+               <div class="div-icon3 d-flex justify-content-center align-items-center rounded-3">
+                      <i class="fa-solid fa-heart-crack text-white"></i>
+                </div>
+                <div>
+                    <h6 class="m-0 text-black ">Emergency</h6>
+                    <span class="d-inline-block color2" >
+                      Important contacts for urgent calls
+                    </span>
+                </div>
+              </div>
+              <div id="Emergency">
+                 <!-- <div class="d-flex gap-3 p-2 ps-3 justify-content-between bg-11 mt-3 rounded-3 "> 
+                          <div class="d-flex gap-2" >
+                            <div class="char-sty text-center d-flex align-items-center fw-bolder fs-4 justify-content-center text-white rounded-3">
+                                A                                    
+                            </div>
+                            <div>
+                            <span class="d-block fw-bolder">ahmed</span>
+                            <div class="d-flex gap-2 pt-1">
+                              <span class="d-block color2 align-self-center" >01099905045</span>
+
+                            </div>
+                            </div>
+                            </div>
+                              <div class="style-div22 bg-12  d-flex justify-content-center align-items-center rounded-3 p-1 align-self-center">
+                                    <i class="fa-solid fa-phone text-danger fs-6"></i>
+                              </div>
+                    </div>  -->
+                </div>
+            </div>  
+          </div>
+        </div>
+         
+        </div>
+       </div>
+
+</section>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+</body>
+</html>
